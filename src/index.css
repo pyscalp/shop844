@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles if needed, but mostly rely on Tailwind */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #2d3748; /* dark gray */
+  background-color: #f7fafc; /* light background */
+}
+
+/* NavLink active state */
+.nav-link-active {
+  @apply text-primary-500 font-semibold;
+}
+
+.nav-link-inactive {
+  @apply text-gray-700 hover:text-primary-500 transition-colors duration-300;
+}
